@@ -67,7 +67,19 @@ Real-time assessment of the design alternatives in terms of soil-structure inter
 
 
 # Publications
-* J. Ninic, C. Koch and J. Stascheit, An integrated platform for design and numerical analysis of shield tunnelling processes on different levels of detail, Advances in Engineering Software, 2017. ![pdf]https://github.com/satbim/satbim/blob/master/doc/papers/aes2017.pdf 
-* J. Ninic and C. Koch. Parametric multi-level tunnel modelling for design support and numerical analysis, IV International Conference on Computational Methods in Tunneling and Subsurface Engineering (EURO:TUN 2017), Innsbruck, Austria, pp. 169-176 2017.
-* H.G. Bui, A. Alsahly, J. Ninic and G. Meschke. BIM-based Model Generation and High Performance Simulation of Soil-Structure Interaction in Mechanized Tunnelling. Parallel, Distributed, Grid and Cloud Computing for Engineering (PARENG 2017), Pécs, Hungary,  2017.
-* J. Ninic, C. Koch and W. Tizani. Parametric information modelling of mechanised tunnelling projects for multi-level decision support. 24th International Workshop on Intelligent Computing in Engineering (EG-ICE), UoN, UK, 2017. 
+## Technical report
+* J. Ninic, SATBIM: Simulations for multi level Analysis of interactions in Tunnelling based on the Building Information Modelling technology. 2019. [pdf](https://github.com/satbim/satbim/blob/master/doc/report/satbim_public.pdf)
+
+## Journal publications
+* J. Ninic, C. Koch and J. Stascheit, An integrated platform for design and numerical analysis of shield tunnelling processes on different levels of detail, Advances in Engineering Software, 2017.[pdf](https://github.com/satbim/satbim/blob/master/doc/papers/aes2017.pdf)
+* 1.	J. Ninić, H.G. Bui, C. Koch and G. Meschke, “Computationally efficient simulations in urban mechanized tunnelling based on multi-level BIM models“, Journal of Computing in Civil Engineering, 2019. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/jcce_ninc_accepted.pdf)
+* 2.	J. Stascheit, J. Ninić, G. Meschke, F. Hegemann and U. Maidl. Building Information Modelling in mechanised shield tunnelling – A practitioner's outlook to the near future Geomechanik und Tunnelbau. 11(1), 34-49, 2018. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/Stascheit_et_al-2018-Geomechanics_and_Tunnelling.pdf)
+
+## Conference proceedings
+* J. Ninic and C. Koch. Parametric multi-level tunnel modelling for design support and numerical analysis, IV International Conference on Computational Methods in Tunneling and Subsurface Engineering (EURO:TUN 2017), Innsbruck, Austria, pp. 169-176 2017. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/eurotun2017.pdf)
+* H.G. Bui, A. Alsahly, J. Ninic and G. Meschke. BIM-based Model Generation and High Performance Simulation of Soil-Structure Interaction in Mechanized Tunnelling. Parallel, Distributed, Grid and Cloud Computing for Engineering (PARENG 2017), Pécs, Hungary,  2017. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/bui_et_al.pdf)
+* J. Ninic, C. Koch and W. Tizani. Parametric information modelling of mechanised tunnelling projects for multi-level decision support. 24th International Workshop on Intelligent Computing in Engineering (EG-ICE), UoN, UK, 2017. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/Final.pdf)
+* J. Ninić, Ch. Koch and W. Tizani, “Meta Models for Real-Time Design Assessment Within an Integrated Information and Numerical Modelling Framework”, Advanced Computing Strategies for Engineering, Lecture Notes in Computer Science, 10836 . pp. 1-18. ISSN 0302-9743, 2018. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/egice18_Ninic_Koch_Tizani_R1.pdf)
+* J. Ninić, H.G. Bui and G. Meschke, “Parametric Design and Isogeometric Analysis of Tunnel Linings within the Building Information Modelling Framework”, 26th International Workshop on Intelligent Computing in Engineering EG-ICE, Leuven, Belgium, 2019. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/eg-ice19_paper19.pdf)
+* Hegemann, F., Stascheit, J., Maidl, U., & Ninić, J. Application of Building Information Modelling in a tunnelling project and a data exchange with a process controlling software. In Underground Construction Prague 2019, 2019. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/uc-2019-session-5-oral-04-stascheit_final.pdf)
+
