@@ -67,7 +67,7 @@ Real-time assessment of the design alternatives in terms of soil-structure inter
 
 
 # Publications
-* J. Ninic, C. Koch and J. Stascheit, An integrated platform for design and numerical analysis of shield tunnelling processes on different levels of detail, Advances in Engineering Software, 2017. [pdf]https://github.com/satbim/satbim/blob/master/doc/papers/aes2017.pdf 
+* J. Ninic, C. Koch and J. Stascheit, An integrated platform for design and numerical analysis of shield tunnelling processes on different levels of detail, Advances in Engineering Software, 2017. [pdf] https://github.com/satbim/satbim/blob/master/doc/papers/aes2017.pdf 
 * J. Ninic and C. Koch. Parametric multi-level tunnel modelling for design support and numerical analysis, IV International Conference on Computational Methods in Tunneling and Subsurface Engineering (EURO:TUN 2017), Innsbruck, Austria, pp. 169-176 2017.
 * H.G. Bui, A. Alsahly, J. Ninic and G. Meschke. BIM-based Model Generation and High Performance Simulation of Soil-Structure Interaction in Mechanized Tunnelling. Parallel, Distributed, Grid and Cloud Computing for Engineering (PARENG 2017), Pécs, Hungary,  2017.
 * J. Ninic, C. Koch and W. Tizani. Parametric information modelling of mechanised tunnelling projects for multi-level decision support. 24th International Workshop on Intelligent Computing in Engineering (EG-ICE), UoN, UK, 2017. 
