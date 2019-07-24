@@ -1,5 +1,3 @@
-Welcome to the satbim wiki!
-
 # SatBim Wiki
 
 # Description
@@ -66,6 +64,12 @@ The simulation model for tunnelling is generated based on geometry and semantics
 Real-time assessment of the design alternatives in terms of soil-structure interaction effects on multi-user multi-touch video wall is enabled. Utilizing the latest technology like a multi-touch multi-user video wall (shown in Figure below), the design alternatives can be evaluated directly to support design, collaboration and decision making in important meetings, for example with investors.
 
 ![Multi-user multi-touch video wall](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Jelena_wall_1.jpg)
+
+# Acknowledgement
+This project has received funding from the European Union’s Horizon 2020 research and innovation programme
+under the Marie Sklodowska-Curie grant agreement No 702874 “SATBIM — Simulations for multi-level Analysis
+of interactions in Tunnelling based on the Building Information Modelling technology”. This support is gratefully
+acknowledged.
 
 
 # Publications
