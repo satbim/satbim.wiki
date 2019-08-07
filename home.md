@@ -45,6 +45,7 @@ Combining all individual components on selected the LoDs (lining with its alignm
 The simulation model for tunnelling is generated based on geometry and semantics from the design model exported by means of custom Dynamo nodes. The geometry of all individual components is exported in ACIS format, while the model semantics are exported to text files for each component separately, containing the local parameters, together with one main file containing the global parameters. Our newly developed tool “SatBimModeller” with a high degree of automation reads the geometry and semantic data, generates numerical model, setups and then executes the simulation model and post-processes the results for visualisation in the design tool.
 
 ![SATBIM flow](http://www.sd.rub.de/grafiken/Aktuelles/SATBIM.png)
+![SATBIM flow for 1km section with City model](https://github.com/satbim/satbim/blob/master/doc/figures/satbim_city.png)
 
 ## Multi-level numerical models of the tunneling components
 Figure below illustrates the numerical models for tunnel components equivalent to the corresponding information models shown in Figure in section "Components of the information model on different LoDs" . On LoD 1, the soil is modelled applying a non-structural model (using the subgrade reaction method), while on LoD 2 and 3, structural elements are used: the geometry is a substitute soil domain for LoD 2, while for LoD 3, detailed geometry is imported in a CAD format. 
@@ -64,6 +65,8 @@ The simulation model for tunnelling is generated based on geometry and semantics
 Real-time assessment of the design alternatives in terms of soil-structure interaction effects on multi-user multi-touch video wall is enabled. Utilizing the latest technology like a multi-touch multi-user video wall (shown in Figure below), the design alternatives can be evaluated directly to support design, collaboration and decision making in important meetings, for example with investors.
 
 ![Multi-user multi-touch video wall](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Jelena_wall_1.jpg)
+
+# Visualization of structural assessment in BIM
 
 
 # Publications
