@@ -62,7 +62,7 @@ For the built environment, in case of the simplest representation (LoD 1), build
 The simulation model for tunnelling is generated based on geometry and semantics from the design model exported by means of custom Dynamo nodes. The geometry of all individual components is exported in ACIS format, while the model semantics are exported to text files for each component separately, containing the local parameters, together with one main file containing the global parameters. Our newly developed tool “SatBimModeller” with a high degree of automation reads the geometry and semantic data, generates numerical model, setups and then executes the simulation model and post-processes the results for visualisation in the design tool.
 
 
-![Automatic_workflow_generation_of_tunnel](https://github.com/satbim/satbim/blob/master/doc/figures/automatic_large.png)
+![Automatic_workflow_generation_of_tunnel](https://github.com/satbim/satbim/blob/master/doc/figures/automatic_large_new.png)
 
 
 Figure below shows how SATBIM is used to automatically generate information and numerical models based on available  i) geological data of the soil, ii) tunnel design, including tunnel alignment and tunnel structure, iii) TBM geometry and iv) a City model. The plaform enabels:
