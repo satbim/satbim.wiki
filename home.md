@@ -79,7 +79,7 @@ Real-time assessment of the design alternatives in terms of soil-structure inter
 
 ![Multi-user multi-touch video wall](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Jelena_wall_1.jpg)
 
-#BIM-to-IGA assesment of tunnel lining
+# BIM-to-IGA assesment of tunnel lining
 
 Further developments, include the extension of the devised framework by utilizing the advantages of high-order geometry definition of the lining structure in the design software to generate higher-order and higher-continuity numerical models, maximizing the computational and modelling efficiency. A fully automatized design-through-analysis workflow solution for segmented tunnel lining was developed based on a fully parametric design model developed as a Revit plugin and an isogeometric B-Rep analysis software (IBRA), connected through an interface implemented with the Revit plugin Dynamo. •	This application enables assessment of large tunnel sections (>300 m) which are parametrically generated and analysed based on given alignment and design parameters. Whole design-through-analysis workflow takes less than 10 min for geometry generation, reconstruction and calculation of the model.
 
