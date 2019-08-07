@@ -47,14 +47,6 @@ The simulation model for tunnelling is generated based on geometry and semantics
 ![SATBIM flow](http://www.sd.rub.de/grafiken/Aktuelles/SATBIM.png)
 
 
-Figure below shows how SATBIM is used to automatically generate information and numerical models based on available  i) geological data of the soil, ii) tunnel design, including tunnel alignment and tunnel structure, iii) TBM geometry and iv) a City model. The plaform enabels:
-* Automatic workflow from CAD over Revit to design assessment
-* Combining individual components on selected LoDs
-* Exporting geometry and semantics for feneration of the simulation model using SatbimModeller
-* Exploration of design alternatives
-
-![SATBIM flow for 1km section with City model](https://github.com/satbim/satbim/blob/master/doc/figures/satbim_city.png)
-
 ## Multi-level numerical models of the tunneling components
 Figure below illustrates the numerical models for tunnel components equivalent to the corresponding information models shown in Figure in section "Components of the information model on different LoDs" . On LoD 1, the soil is modelled applying a non-structural model (using the subgrade reaction method), while on LoD 2 and 3, structural elements are used: the geometry is a substitute soil domain for LoD 2, while for LoD 3, detailed geometry is imported in a CAD format. 
 
@@ -69,12 +61,30 @@ For the built environment, in case of the simplest representation (LoD 1), build
 
 The simulation model for tunnelling is generated based on geometry and semantics from the design model exported by means of custom Dynamo nodes. The geometry of all individual components is exported in ACIS format, while the model semantics are exported to text files for each component separately, containing the local parameters, together with one main file containing the global parameters. Our newly developed tool “SatBimModeller” with a high degree of automation reads the geometry and semantic data, generates numerical model, setups and then executes the simulation model and post-processes the results for visualisation in the design tool.
 
+
+![Automatic_workflow_generation_of_tunnel](https://github.com/satbim/satbim/blob/master/doc/figures/automatic_large.png)
+
+
+Figure below shows how SATBIM is used to automatically generate information and numerical models based on available  i) geological data of the soil, ii) tunnel design, including tunnel alignment and tunnel structure, iii) TBM geometry and iv) a City model. The plaform enabels:
+* Automatic workflow from CAD over Revit to design assessment
+* Combining individual components on selected LoDs
+* Exporting geometry and semantics for feneration of the simulation model using SatbimModeller
+* Exploration of design alternatives
+
+![SATBIM flow for 1km section with City model](https://github.com/satbim/satbim/blob/master/doc/figures/satbim_city.png)
+
 # Visualization of structural assessment in BIM
+
 Real-time assessment of the design alternatives in terms of soil-structure interaction effects on multi-user multi-touch video wall is enabled. Utilizing the latest technology like a multi-touch multi-user video wall (shown in Figure below), the design alternatives can be evaluated directly to support design, collaboration and decision making in important meetings, for example with investors.
 
 ![Multi-user multi-touch video wall](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Jelena_wall_1.jpg)
 
-# Visualization of structural assessment in BIM
+#BIM-to-IGA assesment of tunnel lining
+
+Further developments, include the extension of the devised framework by utilizing the advantages of high-order geometry definition of the lining structure in the design software to generate higher-order and higher-continuity numerical models, maximizing the computational and modelling efficiency. A fully automatized design-through-analysis workflow solution for segmented tunnel lining was developed based on a fully parametric design model developed as a Revit plugin and an isogeometric B-Rep analysis software (IBRA), connected through an interface implemented with the Revit plugin Dynamo. •	This application enables assessment of large tunnel sections (>300 m) which are parametrically generated and analysed based on given alignment and design parameters. Whole design-through-analysis workflow takes less than 10 min for geometry generation, reconstruction and calculation of the model.
+
+![BIM-to-iga lining](https://github.com/satbim/satbim/blob/master/doc/figures/example3.png)
+
 
 
 # Publications
