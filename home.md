@@ -95,6 +95,7 @@ Further developments, include the extension of the devised framework by utilizin
 * J. Ninic, C. Koch and J. Stascheit, An integrated platform for design and numerical analysis of shield tunnelling processes on different levels of detail, Advances in Engineering Software, 2017.[pdf](https://github.com/satbim/satbim/blob/master/doc/papers/aes2017.pdf)
 * J. Ninić, H.G. Bui, C. Koch and G. Meschke, “Computationally efficient simulations in urban mechanized tunnelling based on multi-level BIM models“, Journal of Computing in Civil Engineering, 2019. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/jcce_ninc_accepted.pdf)
 * J. Stascheit, J. Ninić, G. Meschke, F. Hegemann and U. Maidl. Building Information Modelling in mechanised shield tunnelling – A practitioner's outlook to the near future Geomechanik und Tunnelbau. 11(1), 34-49, 2018. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/Stascheit_et_al-2018-Geomechanics_and_Tunnelling.pdf)
+* J Ninić, C Koch, A Vonthron, W Tizani, M König. Integrated parametric multi-level information and numerical modelling of mechanised tunnelling projects. Advanced Engineering Informatics vol 43, 2020. [pdf]
 
 ## Conference proceedings
 * J. Ninic and C. Koch. Parametric multi-level tunnel modelling for design support and numerical analysis, IV International Conference on Computational Methods in Tunneling and Subsurface Engineering (EURO:TUN 2017), Innsbruck, Austria, pp. 169-176 2017. [pdf](https://github.com/satbim/satbim/blob/master/doc/papers/eurotun2017.pdf)
