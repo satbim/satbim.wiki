@@ -77,7 +77,7 @@ Figure below shows how SATBIM is used to automatically generate information and 
 
 Real-time assessment of the design alternatives in terms of soil-structure interaction effects on multi-user multi-touch video wall is enabled. Utilizing the latest technology like a multi-touch multi-user video wall (shown in Figure below), the design alternatives can be evaluated directly to support design, collaboration and decision making in important meetings, for example with investors.
 
-![Multi-user multi-touch video wall](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Jelena_wall_1.jpg)
+![Multi-user multi-touch video wall](https://github.com/satbim/satbim/blob/master/doc/figures/video_wall.jpg)
 
 # BIM-to-IGA assesment of tunnel lining
 
