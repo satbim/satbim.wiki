@@ -35,7 +35,7 @@ The appraisal of different design alternatives is essential for ensuring optimal
 ## Components of the information model on different LoDs
 
 A realistic model to be applied during the design and the construction phase needs to represent all components of the tunnelling process relevant for the prognosis of the response of the surrounding soil during excavation. These components include the soil, the TBM with its main components (e.g., thrust cylinders), the segmental lining, support measures at the tunnel face (slurry, earth muck or compressed air), the tail void grout, and existing infrastructure. The parametric families on different LoDs established in Revit are manipulated with custom nodes implemented in Dynamo, resulting in the BIM model as shown in Figure below.
-![Information models on different LoDs](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/tim_components.png)
+![Information models on different LoDs](https://github.com/satbim/satbim/blob/master/doc/figures/tim_components.png)
 ## Generation of the information model
 Combining all individual components on selected the LoDs (lining with its alignment and grouting, soil with excavation, TBM, and buildings), the complete tunnel information model is generated as shown in Figure below. For each component, individual local parameters (LoD, geometrical and material parameters) are defined. On the other hand, there are also global parameters that are shared by multiple components such as ring length, excavation radius, number of steps/slices, overburden, etc. These local parameters are keeping the consistency of the global model.
 
