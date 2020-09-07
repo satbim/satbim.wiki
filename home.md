@@ -55,7 +55,7 @@ For the tunnel structure on LoD 1, a non-structural model (volume loss method) i
 On LoD 1, the TBM is modelled with a displacement control approach; on LoD 2 as a solid deformable body interacting with the soil through the contact interface, while on LoD 3, a more detailed structural model is implemented.
 
 For the built environment, in case of the simplest representation (LoD 1), buildings are modelled with a substitute dead load acting on the soil surface, while structural models are used on LoD 2 and LoD 3, where either a substitute or a detailed structural models are employed.
-![Multi-level numerical models](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/num_components.png)
+![Multi-level numerical models](https://github.com/satbim/satbim/blob/master/doc/figures/num_components.png)
 
 ## Automatic generation of the simulation models based on design in BIM
 
