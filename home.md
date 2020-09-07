@@ -6,7 +6,7 @@ With increasing urbanization and mobility, the need for underground facilities a
 interaction integrated in the framework of Building Information Modelling to support engineering decisions during
 the project life cycle and to allow for the evaluation and minimization of risks on the existing infrastructure. SATBIM is and integrated platform for structural analysis, visualisation and optimization of the mechanized tunnelling process from early stages of the design over to the construction and the operation phase. The complete concept will be validated using
 industrial data with reference real tunnel project. The output will have wide implication on technology with expected high academic and industrial impact.
-![SATBIM concept](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/concept_satbim_1.png)
+![SATBIM concept](https://github.com/satbim/satbim/blob/master/doc/figures/concept_satbim_1.png)
 
 
 # Tunnel information model
@@ -30,7 +30,7 @@ providing an insight into stability and safety of the design.
 
 The appraisal of different design alternatives is essential for ensuring optimal designs. The current state of the art process is cumbersome and requires significant computing resources and time (process-oriented simulations including all details can take days or weeks to complete). However, in the conceptual phase, a designer often only needs approximate estimations for many different scenarios, e.g. tunnel track alternatives. To ensure a seamless workflow, the computation time should be minimised. If preliminary analysis (with consideration of uncertainties) indicates the potential for hazards, a more detailed evaluation of the model is required. The approach of the SATBIM project fulfils these requirements by dynamically generating simulation models from BIM models at the required LoD for the specific problem to be solved. For example, minimising the overall risk of damage to buildings needs high LoD for structures (see figure below), while estimating stresses in the tunnel structure needs high LoD for lining but low LoD for buildings is sufficient.
 
-![Multi level representation of tunnel components](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/Lods_build_lining.png)
+![Multi level representation of tunnel components](https://github.com/satbim/satbim/blob/master/doc/figures/lods_building_lining.png)
 
 ## Components of the information model on different LoDs
 
@@ -39,12 +39,12 @@ A realistic model to be applied during the design and the construction phase nee
 ## Generation of the information model
 Combining all individual components on selected the LoDs (lining with its alignment and grouting, soil with excavation, TBM, and buildings), the complete tunnel information model is generated as shown in Figure below. For each component, individual local parameters (LoD, geometrical and material parameters) are defined. On the other hand, there are also global parameters that are shared by multiple components such as ring length, excavation radius, number of steps/slices, overburden, etc. These local parameters are keeping the consistency of the global model.
 
-![Tunnel Information Model](https://github.com/satbim/satbim_internal/blob/master/Docu/satbim_latex/figures/tim_model_1.png)
+![Tunnel Information Model](https://github.com/satbim/satbim/blob/master/doc/figures/tim_model_1.png)
 
 # BIM-based multi-level numerical modelling of the shield tunneling process
 The simulation model for tunnelling is generated based on geometry and semantics from the design model exported by means of custom Dynamo nodes. The geometry of all individual components is exported in ACIS format, while the model semantics are exported to text files for each component separately, containing the local parameters, together with one main file containing the global parameters. Our newly developed tool “SatBimModeller” with a high degree of automation reads the geometry and semantic data, generates numerical model, setups and then executes the simulation model and post-processes the results for visualisation in the design tool.
 
-![SATBIM flow](http://www.sd.rub.de/grafiken/Aktuelles/SATBIM.png)
+![SATBIM flow](https://github.com/satbim/satbim/blob/master/doc/figures/satbim.png)
 
 
 ## Multi-level numerical models of the tunneling components
